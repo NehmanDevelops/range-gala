@@ -15,6 +15,6 @@ node serve.js          # then open http://localhost:8130   (or just double-click
   - Visitors type the password once per browser tab; a wrong password shows an error and nothing else.
 - Everything editable lives in the `CONFIG` block at the top of the script in `site.html` (date/times, venue, logos, program, awards, menu, tables). Search for `[TO CONFIRM` to find placeholders still waiting on real info.
 - Logos (Range, Ensemble, Kensington, Travel Edge, in Dany's order) are in `assets/logo-*.png`, cut from the invite's logo strip. Event details come from Michelle Singh's invite email (forwarded by Dany 2026-11-10).
-- "Find Your Table" opens by itself Dec 16, 5:00 PM ET (device clock; no one needs to be at a computer). Load the real list into `CONFIG.seating` beforehand: with no list, guests see "see the welcome desk". The old `?unlock=1` preview was removed so nobody can open it early.
+- "Find Your Table" opens by itself Wed Dec 9, 00:00 ET (Marie 2026-12-02). Load the real list into `CONFIG.seating`; with no list guests see "your table number will be posted here soon". Dinner Menu section and floor-plan images were removed the same day (see git history to restore).
 - Publish: seal, then commit `index.html` and push (Vercel redeploys in seconds).
 - Needs no build step and no dependencies.
