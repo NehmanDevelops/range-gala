@@ -10,6 +10,7 @@ git clone https://github.com/NehmanDevelops/range-gala.git
 cd range-gala
 node serve.js          # then open http://localhost:8130   (or just double-click index.html)
 ```
+- **OPEN since 2026-12-15 (Marie): no password.** Publish changes with `node tools/open.js` (reads `site.html`), then commit `index.html`. Do not use `seal.js` unless the password should come back. The paragraph below describes the old password mode.
 - **The site is password protected.** `index.html` is only an encrypted shell (AES-256-GCM, key from the password via PBKDF2); the readable page is `site.html`, which is git-ignored and never committed. Password: ask Nehman / Dany (it is not stored in this repo).
   - Edit: `SEAL_PASSWORD=... node tools/unseal.js` (writes `site.html`), change `site.html`, preview it with `node serve.js` at http://localhost:8130/site.html, then `SEAL_PASSWORD=... node tools/seal.js` and commit `index.html`.
   - Visitors type the password once per browser tab; a wrong password shows an error and nothing else.
